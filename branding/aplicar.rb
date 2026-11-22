@@ -90,7 +90,8 @@ end
 # ── 7. Aspecto: a nossa folha (public/stratechna/aspecto.css) no fim do <head>,
 #       DEPOIS da folha do DocuSeal, para as fichas redefinidas ganharem.
 #       Só se acrescenta uma linha; o layout do upstream fica igual.
-ASPECTO = "    <link rel=\"stylesheet\" href=\"/stratechna/aspecto.css?v=1\" media=\"all\">\n  </head>"
+ASPECTO = "    <link rel=\"stylesheet\" href=\"/stratechna/aspecto.css?v=1\" media=\"all\">\n" \
+          "    <script src=\"https://orbit.stratechna.com/assets/orbit/js/orbit-barra-loader.js\" data-app=\"sign\" data-sitio=\"baixo-esquerda\" defer></script>\n  </head>"
 %w[application form plain].each do |l|
   rel = "app/views/layouts/#{l}.html.erb"
   texto = APP.join(rel).exist? ? APP.join(rel).read : ''
